@@ -1,0 +1,97 @@
+# Miscellaneous / OS Specific
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs and Editors (VS Code, Android Studio, IntelliJ, Sublime)
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.code-workspace
+.history/
+*.sublime-project
+*.sublime-workspace
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Android Specific
+.gradle/
+local.properties
+*.keystore
+*.jks
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/local.properties
+/android/.gradle/
+/android/captures/
+*.apk
+*.ap_
+*.aab
+
+# iOS Specific
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flash/
+*.mode1v3
+*.mode2v3
+*.owner
+*.pbxuser
+*.perspectivev3
+xcuserdata/
+MostRecentWindowStoryboardStates/
+*.xcworkspace/
+/ios/Runner/GeneratedPluginRegistrant.*
+
+# Windows Desktop Ephemerals
+/windows/flutter/ephemeral/
+/windows/flutter/Generated.props
+/windows/CMakeLists.txt.user
+
+# macOS Desktop Ephemerals
+/macos/Flutter/ephemeral/
+/macos/Flutter/Generated.xcconfig
+
+# Linux Desktop Ephemerals
+/linux/flutter/ephemeral/
+/linux/flutter/generated/
+
+# Symbolication and Obfuscation
+app.*.symbols
+app.*.map.json
+
+# System generation and scratch dirs
+.agents/
+scratch/
